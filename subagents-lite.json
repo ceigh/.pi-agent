@@ -1,5 +1,7 @@
 {
   "agent": {
-    "seo-blog-writer": "openai/gpt-6.2-astra"
+    "seo-blog-writer": "openai/gpt-6.2-astra",
+    "seo-blog-reviewer": "openai/gpt-6.2-astra",
+    "social-post-writer": "openai/gpt-6.2-astra"
   }
 }
