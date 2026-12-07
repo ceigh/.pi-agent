@@ -20,6 +20,7 @@
       "rm *backend*": "deny",
       "sed -i *backend*": "deny",
       "bunx *": "deny",
+      "bun x *": "deny",
       "bun dev *": "deny",
       "bun run dev *": "deny",
       "bun --watch *": "deny",
