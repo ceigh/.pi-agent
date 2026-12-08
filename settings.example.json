@@ -9,16 +9,16 @@
   "enableInstallTelemetry": false,
   "enableAnalytics": false,
   "doubleEscapeAction": "tree",
-  "defaultProvider": "openai",
+  "defaultProvider": "openai-codex",
   "enabledModels": [
-    "openai/gpt-6.2-astra",
-    "openai/gpt-6.2-sol",
-    "openai/gpt-6.1-terra"
+    "openai-codex/gpt-6.2-sol",
+    "openai-codex/gpt-6.1-terra",
+    "openai-codex/gpt-6.2-astra"
   ],
   "modelThinkingLevels": {
-    "openai/gpt-6.2-astra": "medium",
-    "openai/gpt-6.2-sol": "medium",
-    "openai/gpt-6.1-terra": "low"
+    "openai-codex/gpt-6.2-sol": "medium",
+    "openai-codex/gpt-6.1-terra": "low",
+    "openai-codex/gpt-6.2-astra": "medium"
   },
   "defaultModel": "gpt-6.2-sol",
   "defaultThinkingLevel": "medium",
@@ -31,5 +31,7 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:@gotgenes/pi-permission-system@42.2.1\",\"scope\":\"user\"}": "42.2.1",
     "{\"source\":\"npm:@gotgenes/pi-autoformat@5.2.0\",\"scope\":\"user\"}": "5.2.0"
-  }
+  },
+  "httpIdleTimeoutMs": 120000,
+  "hideThinkingBlock": true
 }
