@@ -1,7 +1,18 @@
 {
   "agent": {
-    "seo-blog-writer": "openai/gpt-6.2-astra",
-    "seo-blog-reviewer": "openai/gpt-6.2-astra",
-    "social-post-writer": "openai/gpt-6.2-astra"
+    "default": "openai-codex/gpt-6.2-sol",
+    "defaultThinking": "medium",
+    "seo-blog-writer": "openai-codex/gpt-6.2-sol",
+    "seo-blog-reviewer": "openai-codex/gpt-6.2-astra",
+    "social-post-writer": "openai-codex/gpt-6.2-sol",
+    "disableDefaultAgents": true,
+    "widgetCompact": true,
+    "modelDisplayStyle": "name",
+    "modelThinkingPlacement": "metadata",
+    "showTurns": false,
+    "showCost": true
+  },
+  "concurrency": {
+    "default": 1
   }
 }

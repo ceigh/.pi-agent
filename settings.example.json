@@ -1,5 +1,16 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "defaultProvider": "openai-codex",
+  "enabledModels": [
+    "openai-codex/gpt-6.2-sol",
+    "openai-codex/gpt-6.2-astra"
+  ],
+  "defaultModel": "gpt-6.2-sol",
+  "defaultThinkingLevel": "medium",
+  "modelThinkingLevels": {
+    "openai-codex/gpt-6.2-sol": "medium",
+    "openai-codex/gpt-6.2-astra": "medium"
+  },
   "lastChangelogVersion": "1.7.0",
   "transport": "auto",
   "quietStartup": true,
@@ -9,20 +20,15 @@
   "enableInstallTelemetry": false,
   "enableAnalytics": false,
   "doubleEscapeAction": "tree",
-  "defaultProvider": "openai-codex",
-  "enabledModels": [
-    "openai-codex/gpt-6.2-sol",
-    "openai-codex/gpt-6.1-terra",
-    "openai-codex/gpt-6.2-astra"
-  ],
-  "modelThinkingLevels": {
-    "openai-codex/gpt-6.2-sol": "medium",
-    "openai-codex/gpt-6.1-terra": "low",
-    "openai-codex/gpt-6.2-astra": "medium"
-  },
-  "defaultModel": "gpt-6.2-sol",
-  "defaultThinkingLevel": "medium",
   "fullscreenScrollbar": "hidden",
+  "httpIdleTimeoutMs": 120000,
+  "hideThinkingBlock": true,
+  "compaction": {
+    "keepRecentTokens": 10000
+  },
+  "codemode": {
+    "inlineBudget": 1000
+  },
   "packages": [
     "npm:@gotgenes/pi-permission-system@42.2.1",
     "npm:@gotgenes/pi-autoformat@5.2.0",
@@ -31,7 +37,5 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:@gotgenes/pi-permission-system@42.2.1\",\"scope\":\"user\"}": "42.2.1",
     "{\"source\":\"npm:@gotgenes/pi-autoformat@5.2.0\",\"scope\":\"user\"}": "5.2.0"
-  },
-  "httpIdleTimeoutMs": 120000,
-  "hideThinkingBlock": true
+  }
 }
