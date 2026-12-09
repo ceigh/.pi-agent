@@ -5,6 +5,7 @@
     "seo-blog-writer": "openai-codex/gpt-6.2-sol",
     "seo-blog-reviewer": "openai-codex/gpt-6.2-astra",
     "social-post-writer": "openai-codex/gpt-6.2-sol",
+    "reviewer": "openai-codex/gpt-6.2-astra",
     "disableDefaultAgents": true,
     "widgetCompact": true,
     "modelDisplayStyle": "name",
